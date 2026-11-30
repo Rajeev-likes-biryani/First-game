@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://hakr1yraunts"]
+
+[ext_resource type="PackedScene" uid="uid://cogi2pmas3dew" path="res://scenes/coin.tscn" id="1_ldkip"]
+[ext_resource type="Script" uid="uid://ymks3q0eefm" path="res://scripts/coin.gd" id="2_rdkb7"]
+
+[node name="Coin" unique_id=1620116165 instance=ExtResource("1_ldkip")]
+script = ExtResource("2_rdkb7")
