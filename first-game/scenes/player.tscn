@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b05vrk3rcaoji"]
 
 [ext_resource type="Texture2D" uid="uid://tjryliml3xsg" path="res://assets/sprites/knight.png" id="1_3vyb7"]
-[ext_resource type="Script" uid="uid://bo0etopc2xf13" path="res://player.gd" id="1_g2els"]
+[ext_resource type="Script" uid="uid://bo0etopc2xf13" path="res://scripts/player.gd" id="1_g2els"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
 atlas = ExtResource("1_3vyb7")
@@ -171,7 +171,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
 radius = 5.0
 
-[node name="player" type="CharacterBody2D" unique_id=1130965860]
+[node name="player" type="CharacterBody2D" unique_id=1130965860 groups=["player"]]
 script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1872827054]
