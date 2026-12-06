@@ -10,6 +10,7 @@ extends Node2D
 
 var is_falling: bool = false
 
+
 func _process(delta: float) -> void:
 	if is_falling:
 		global_position.y += fall_speed * delta
