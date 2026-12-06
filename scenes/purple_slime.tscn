@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://ckpd1j16yqfcu"]
+
+[ext_resource type="Script" uid="uid://cixh4082h0fea" path="res://scripts/purple_slime.gd" id="1_p4tba"]
+[ext_resource type="PackedScene" uid="uid://bu1xce27sl27d" path="res://scenes/fireball.tscn" id="2_o0hry"]
+[ext_resource type="Texture2D" uid="uid://b21nym65vaufx" path="res://assets/sprites/slime_purple.png" id="3_818gd"]
+[ext_resource type="PackedScene" uid="uid://blvwdlr0punbb" path="res://scenes/killzone.tscn" id="4_o0hry"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p467k"]
+atlas = ExtResource("3_818gd")
+region = Rect2(72, 0, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vw4l"]
+atlas = ExtResource("3_818gd")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kw5n6"]
+atlas = ExtResource("3_818gd")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4btqv"]
+atlas = ExtResource("3_818gd")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bf0kl"]
+atlas = ExtResource("3_818gd")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuyyj"]
+atlas = ExtResource("3_818gd")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ke5v3"]
+atlas = ExtResource("3_818gd")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p467k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vw4l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kw5n6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4btqv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bf0kl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuyyj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ke5v3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(12, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(13, 13)
+
+[node name="purpleSlime" type="Area2D" unique_id=1663634057 groups=["Mobs"]]
+script = ExtResource("1_p4tba")
+fireball_scene = ExtResource("2_o0hry")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1613214161 groups=["Mobs"]]
+position = Vector2(-2, 6)
+sprite_frames = SubResource("SpriteFrames_xrivr")
+autoplay = "default"
+frame_progress = 0.93788815
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1768201927 groups=["Mobs"]]
+position = Vector2(-2, 11)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[node name="Mouth" type="Marker2D" parent="." unique_id=1004003290]
+position = Vector2(5, 8)
+
+[node name="shoot timer" type="Timer" parent="." unique_id=1591000178]
+wait_time = 2.0
+autostart = true
+
+[node name="Killzone" parent="." unique_id=1720527421 groups=["Mobs"] instance=ExtResource("4_o0hry")]
+position = Vector2(-9, 7)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1716239034]
+position = Vector2(8, 4)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[connection signal="timeout" from="shoot timer" to="." method="_on_shoot_timer_timeout"]
