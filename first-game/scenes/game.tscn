@@ -507,6 +507,9 @@ position = Vector2(899, -178)
 position = Vector2(-2, -1)
 
 [node name="destination" parent="portal" index="2" unique_id=37472759]
-position = Vector2(-879, 168)
+position = Vector2(976, 173)
+
+[node name="portal" parent="portal" unique_id=1731482155 instance=ExtResource("11_kvpfn")]
+position = Vector2(955, 173)
 
 [editable path="portal"]

@@ -52,6 +52,7 @@ size = Vector2(27, 37)
 [node name="portal" type="Area2D" unique_id=1459238133 groups=["player"]]
 collision_mask = 2
 script = ExtResource("1_1ffj6")
+next_level = "uid://b0t7c4nd0skai"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=92027627]
 position = Vector2(-1, -2)

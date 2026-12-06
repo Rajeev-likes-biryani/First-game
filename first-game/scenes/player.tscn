@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://tjryliml3xsg" path="res://assets/sprites/knight.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://bo0etopc2xf13" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bhq30rwlvwyqa" path="res://assets/sprites/Bow and Arrows.png" id="3_qhqgy"]
+[ext_resource type="Script" uid="uid://e7glogtlmv5h" path="res://scripts/trajectory.gd" id="4_dqkch"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
 atlas = ExtResource("1_3vyb7")
@@ -171,17 +173,90 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
 radius = 5.0
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_4ni07"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l71n6"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ke2ow"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujl30"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_31cv2"]
+atlas = ExtResource("3_qhqgy")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4ni07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l71n6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ke2ow")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujl30")
+}],
+"loop": 0,
+"name": &"charge",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_31cv2")
+}],
+"loop": 0,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="Curve" id="Curve_xrivr"]
+_data = [Vector2(0.0037036985, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
 [node name="player" type="CharacterBody2D" unique_id=1130965860 groups=["player"]]
 script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1872827054]
 position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_13qdw")
-animation = &"run"
+animation = &"idle"
 autoplay = "idle"
-frame = 11
-frame_progress = 0.385884
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=133767013]
 position = Vector2(0, -5)
 shape = SubResource("CircleShape2D_xrivr")
+
+[node name="bow" type="AnimatedSprite2D" parent="." unique_id=1688984168]
+position = Vector2(3, -4)
+scale = Vector2(0.5625, 0.5)
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"idle"
+
+[node name="dummy-arrow" type="Sprite2D" parent="bow" unique_id=472189574]
+z_index = 10
+position = Vector2(3.5555556, 5.9604645e-08)
+scale = Vector2(0.60457516, 0.78571427)
+texture = ExtResource("3_qhqgy")
+region_enabled = true
+region_rect = Rect2(30.96941, 19.450298, 17.03059, 7.839054)
+
+[node name="trajectory" type="Line2D" parent="bow" unique_id=1747076923]
+position = Vector2(-5.3333335, 0)
+points = PackedVector2Array(10, 0, 60, 0)
+width = 5.0
+width_curve = SubResource("Curve_xrivr")
+script = ExtResource("4_dqkch")
+line_points = 15
+time_step = 0.04
