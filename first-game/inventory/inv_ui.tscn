@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cy35x02ookesy"]
+
+[ext_resource type="Script" uid="uid://dfaywplf714pt" path="res://inventory/inv_ui.gd" id="1_f2u1w"]
+[ext_resource type="Texture2D" uid="uid://006on46rdcqd" path="res://assets/sprites/horizontal_type_2.png" id="2_w82yi"]
+[ext_resource type="PackedScene" uid="uid://04ngy1ogf7dh" path="res://inventory/panel.tscn" id="3_dn3an"]
+
+[node name="InvUI" type="Control" unique_id=825199071]
+custom_minimum_size = Vector2(116, 40)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 116.0
+offset_bottom = 40.0
+script = ExtResource("1_f2u1w")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1004699616]
+layout_mode = 0
+offset_right = 116.0
+offset_bottom = 41.0
+texture = ExtResource("2_w82yi")
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect" unique_id=1386902431]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -16.0
+offset_right = 52.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="Panel" parent="NinePatchRect/GridContainer" unique_id=574355431 instance=ExtResource("3_dn3an")]
+layout_mode = 2
+
+[node name="Panel2" parent="NinePatchRect/GridContainer" unique_id=1344657441 instance=ExtResource("3_dn3an")]
+layout_mode = 2
+
+[node name="Panel3" parent="NinePatchRect/GridContainer" unique_id=2078771302 instance=ExtResource("3_dn3an")]
+layout_mode = 2

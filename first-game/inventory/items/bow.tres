@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="invItem" format=3 uid="uid://cskf37m58hr8f"]
+
+[ext_resource type="Script" uid="uid://bp07p6jnr8g04" path="res://inventory/Inventor_item.gd" id="1_ufmbj"]
+[ext_resource type="Texture2D" uid="uid://bhq30rwlvwyqa" path="res://assets/sprites/Bow and Arrows.png" id="2_s86n1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xrivr"]
+atlas = ExtResource("2_s86n1")
+region = Rect2(4.8098726, 0, 9.226211, 16.000319)
+
+[resource]
+script = ExtResource("1_ufmbj")
+name = "bow"
+texture = SubResource("AtlasTexture_xrivr")
+metadata/_custom_type_script = "uid://bp07p6jnr8g04"

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://04ngy1ogf7dh"]
+
+[ext_resource type="Texture2D" uid="uid://b3bly0unavl23" path="res://assets/sprites/type_1.png" id="1_bsqny"]
+[ext_resource type="Script" uid="uid://b5iih6o0oafpl" path="res://inventory/panel.gd" id="1_ly44j"]
+[ext_resource type="FontFile" uid="uid://deboi28ohk5mi" path="res://assets/fonts/PixelOperator8.ttf" id="3_cxtfo"]
+
+[node name="Panel" type="Panel" unique_id=574355431]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(32, 32)
+offset_right = 32.0
+offset_bottom = 32.0
+script = ExtResource("1_ly44j")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1192950336]
+texture = ExtResource("1_bsqny")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1536884115]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 0
+offset_right = 32.0
+offset_bottom = 32.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=48556968]
+layout_mode = 2
+
+[node name="item-display" type="Sprite2D" parent="CenterContainer/Panel" unique_id=1720123862]
+
+[node name="Label" type="Label" parent="CenterContainer/Panel" unique_id=1961009544]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 29.0
+offset_bottom = 24.0
+scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("3_cxtfo")
+text = "99"
+horizontal_alignment = 2
