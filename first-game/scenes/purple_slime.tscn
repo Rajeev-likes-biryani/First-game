@@ -73,6 +73,7 @@ script = ExtResource("1_p4tba")
 fireball_scene = ExtResource("2_o0hry")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1613214161 groups=["Mobs"]]
+z_index = 20
 position = Vector2(-2, 6)
 sprite_frames = SubResource("SpriteFrames_xrivr")
 autoplay = "default"

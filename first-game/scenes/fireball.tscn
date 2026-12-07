@@ -46,18 +46,20 @@ radius = 4.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_13qdw"]
 radius = 4.0
 
-[node name="fireball" type="Area2D" unique_id=1878684623]
+[node name="fireball" type="Area2D" unique_id=1878684623 groups=["projectiles"]]
+z_index = 30
 collision_mask = 3
 script = ExtResource("1_cb14k")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=492715880]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=492715880 groups=["projectiles"]]
 sprite_frames = SubResource("SpriteFrames_xrivr")
 autoplay = "default"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2049517700]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2049517700 groups=["projectiles"]]
 shape = SubResource("CircleShape2D_xrivr")
 
 [node name="Killzone" parent="." unique_id=1720527421 instance=ExtResource("3_43lgj")]
+z_index = 30
 position = Vector2(-20, 10)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=80746503]

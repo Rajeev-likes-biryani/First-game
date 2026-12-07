@@ -47,6 +47,7 @@ size = Vector2(14, 12)
 script = ExtResource("1_n6pvg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2072534710]
+z_index = 20
 position = Vector2(0, -11)
 sprite_frames = SubResource("SpriteFrames_xrivr")
 autoplay = "default"

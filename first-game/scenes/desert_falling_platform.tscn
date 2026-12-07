@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://c3to4opy0mxf8"]
+
+[ext_resource type="Script" uid="uid://d12bhfmq6r6ii" path="res://scripts/desert_falling_platform.gd" id="1_tpllh"]
+[ext_resource type="Texture2D" uid="uid://c3iib15qkseap" path="res://assets/sprites/platforms.png" id="2_rfcu5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(16, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(16, 4)
+
+[node name="desert_falling-platform" type="Node2D" unique_id=974881327]
+z_index = 30
+script = ExtResource("1_tpllh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1293830749]
+texture = ExtResource("2_rfcu5")
+region_enabled = true
+region_rect = Rect2(0, 15.427099, 16.202145, 9.362394)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=651167696]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1815949038]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="trigger_area" type="Area2D" parent="." unique_id=1424575444]
+z_index = 30
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="trigger_area" unique_id=1366832499]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_13qdw")
+
+[node name="Selfdestructtime" type="Timer" parent="." unique_id=345739102]
+
+[node name="fall_timer" type="Timer" parent="." unique_id=1730324867]
+
+[connection signal="area_entered" from="trigger_area" to="." method="_on_trigger_area_area_entered"]
+[connection signal="timeout" from="fall_timer" to="." method="_on_fall_timer_timeout"]

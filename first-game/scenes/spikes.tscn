@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://6hhjoh70o63k"]
+
+[ext_resource type="Texture2D" uid="uid://bklfpha2cdvii" path="res://assets/sprites/Moving Spikes 32x32 scaled 64x64.png" id="1_xbcdo"]
+[ext_resource type="PackedScene" uid="uid://blvwdlr0punbb" path="res://scenes/killzone.tscn" id="2_bflj7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_13qdw"]
+radius = 5.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 5.0
+
+[node name="spikes" type="Area2D" unique_id=509269927]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=109332412]
+texture = ExtResource("1_xbcdo")
+region_enabled = true
+region_rect = Rect2(237.33337, 111, 18.666656, 17.333344)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=243098041]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_13qdw")
+
+[node name="Killzone" parent="." unique_id=1720527421 instance=ExtResource("2_bflj7")]
+position = Vector2(10, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1953606642]
+position = Vector2(-10, -4)
+shape = SubResource("CircleShape2D_xrivr")

@@ -1,0 +1,528 @@
+[gd_scene format=3 uid="uid://dddrkc61tya53"]
+
+[ext_resource type="PackedScene" uid="uid://b05vrk3rcaoji" path="res://scenes/player.tscn" id="1_h23n6"]
+[ext_resource type="Script" uid="uid://iapge57fv2my" path="res://scripts/level_3.gd" id="1_hhfj6"]
+[ext_resource type="Script" uid="uid://cp5wpl4mpo8uu" path="res://scenes/game_manager.gd" id="2_q2dsb"]
+[ext_resource type="Texture2D" uid="uid://qw8dhwaxqt5u" path="res://assets/sprites/world_tileset.png" id="2_uwxec"]
+[ext_resource type="PackedScene" uid="uid://dcyxcftwovq4j" path="res://scenes/slime.tscn" id="3_ah8om"]
+[ext_resource type="FontFile" uid="uid://deboi28ohk5mi" path="res://assets/fonts/PixelOperator8.ttf" id="3_p3r0x"]
+[ext_resource type="PackedScene" uid="uid://ckpd1j16yqfcu" path="res://scenes/purple_slime.tscn" id="4_p6vls"]
+[ext_resource type="PackedScene" uid="uid://c3to4opy0mxf8" path="res://scenes/desert_falling_platform.tscn" id="5_hhfj6"]
+[ext_resource type="PackedScene" uid="uid://6hhjoh70o63k" path="res://scenes/spikes.tscn" id="6_p6vls"]
+[ext_resource type="PackedScene" uid="uid://ejuq8iwrjygn" path="res://scenes/hidden_spike.tscn" id="8_wae8j"]
+[ext_resource type="PackedScene" uid="uid://bw8m46ek3lm0h" path="res://scenes/desert_platform.tscn" id="9_ha73p"]
+[ext_resource type="Texture2D" uid="uid://cxxgia0vgcf5d" path="res://assets/sprites/download (17).jpg" id="10_vcx5n"]
+[ext_resource type="Texture2D" uid="uid://cbl65nklk2j31" path="res://assets/sprites/Pixel desert landscape 8 bit game level background.jpg" id="11_56dhn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4vge2"]
+texture = ExtResource("2_uwxec")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.044838, 8, -6.044838, 8, -8, 8, 8, -8, 8)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.044838, 8, -6.044838, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.639412, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.044838, 8, -6.044838, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.044838, 8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.639412, 8, -8, 8, 8, -8, 8)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.639412, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.044838, 8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:4/0 = 0
+1:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:4/0 = 0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:5/0 = 0
+1:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+2:4/size_in_atlas = Vector2i(3, 3)
+2:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_xrivr"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_4vge2")
+
+[sub_resource type="Animation" id="Animation_vcx5n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1808, -186)]
+}
+
+[sub_resource type="Animation" id="Animation_56dhn"]
+resource_name = "move"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1808, -186), Vector2(1951, -186)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ax3dk"]
+_data = {
+&"RESET": SubResource("Animation_vcx5n"),
+&"move": SubResource("Animation_56dhn")
+}
+
+[node name="level-3" type="Node2D" unique_id=688517746]
+script = ExtResource("1_hhfj6")
+
+[node name="game-manager" type="Node" parent="." unique_id=1144668524]
+script = ExtResource("2_q2dsb")
+
+[node name="score-label" type="Label" parent="game-manager" unique_id=1454972149]
+offset_left = 1988.0
+offset_top = -244.0
+offset_right = 2028.0
+offset_bottom = -221.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+
+[node name="Download(17)" type="Sprite2D" parent="." unique_id=1745957822]
+position = Vector2(247.75, -139.25)
+scale = Vector2(1.3854167, 1.3592594)
+texture = ExtResource("10_vcx5n")
+
+[node name="player" parent="." unique_id=1130965860 instance=ExtResource("1_h23n6")]
+z_index = 20
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1145524344]
+zoom = Vector2(3, 3)
+limit_bottom = 120
+
+[node name="TileMap" type="TileMap" parent="." unique_id=954748373]
+z_index = 10
+tile_set = SubResource("TileSet_xrivr")
+format = 2
+layer_0/name = "background"
+layer_0/tile_data = PackedInt32Array(-1769398, 65536, 9)
+layer_1/name = "Layer0"
+layer_1/tile_data = PackedInt32Array(65533, 131072, 0, 65535, 131072, 0, 0, 131072, 0, 65534, 131072, 0, 1, 131072, 0, 2, 131072, 0, -3, 0, 8, 65531, 196608, 1, 65532, 131072, 1, 131067, 131072, 1, 131068, 196608, 1, 131069, 131072, 1, 131070, 131072, 1, 131071, 196608, 1, 65536, 196608, 1, 65537, 196608, 1, 65538, 131072, 1, 196605, 196608, 1, 196604, 196608, 1, 196603, 196608, 1, 196606, 196608, 1, 196607, 131072, 1, 131072, 196608, 1, 131073, 131072, 1, 131074, 131072, 1, 262140, 196608, 1, 262141, 131072, 1, 262142, 196608, 1, 262143, 196608, 1, 196608, 196608, 1, 196609, 131072, 1, 3, 131072, 1, 4, 131072, 1, 65539, 196608, 1, 5, 589824, 1, 6, 655360, 1, 7, 720896, 1, 8, 131072, 1, 9, 131072, 1, 10, 131072, 1, 11, 131072, 1, 12, 131072, 1, 13, 131072, 1, -65523, 131072, 1, -131059, 131072, 1, -196595, 131072, 1, -262131, 131072, 1, -327667, 131072, 1, -393203, 131072, 1, -393202, 131072, 1, -393201, 131072, 1, -393200, 131072, 1, -393199, 131072, 1, -393198, 131072, 1, -393197, 131072, 1, -393196, 131072, 1, -458732, 131072, 1, -524268, 131072, 1, -589804, 131072, 1, -655340, 131072, 1, -720876, 131072, 1, -720875, 131072, 1, -720874, 131072, 1, -720873, 131072, 1, -720872, 131072, 1, -720871, 131072, 1, -720870, 131072, 1, -786406, 131072, 1, -851942, 131072, 1, -917478, 131072, 1, -983014, 131072, 1, -1048550, 131072, 1, -458739, 131072, 1, -786412, 131072, 1, -1114086, 131072, 1, -1179622, 131072, 1, -1179621, 131072, 1, -1179620, 131072, 1, -1179619, 131072, 1, -1179618, 131072, 1, -1179617, 131072, 1, -1179616, 131072, 1, -1179615, 131072, 1, -1179614, 131072, 1, -1179613, 131072, 1, -1179612, 589824, 0, -1179611, 655360, 0, -1179609, 720896, 0, -1179610, 655360, 0, -1179608, 131072, 0, -1179607, 131072, 0, -1179606, 131072, 0, -1114072, 131072, 1, -1114071, 131072, 1, -1114070, 196608, 1, -1048534, 131072, 1, -1048535, 196608, 1, -1048536, 196608, 1, -1179568, 131072, 0, -1179567, 131072, 0, -1179566, 131072, 0, -1179565, 131072, 0, -1048533, 131072, 1, -1048532, 196608, 1, -1048531, 131072, 1, -1048530, 131072, 1, -1048529, 131072, 1, -1048528, 196608, 1, -1048527, 196608, 1, -1048526, 196608, 1, -1048525, 131072, 1, -1048524, 131072, 1, -1048523, 131072, 1, -1048522, 131072, 1, -1048521, 196608, 1, -1048520, 196608, 1, -1048519, 131072, 1, -1048518, 196608, 1, -1048517, 131072, 1, -1048516, 131072, 1, -1048515, 196608, 1, -1048514, 131072, 1, -1048513, 196608, 1, -1048512, 131072, 1, -1048511, 131072, 1, -1048510, 131072, 1, -1048509, 196608, 1, -1048508, 196608, 1, -1048507, 131072, 1, -1048506, 131072, 1, -1048505, 131072, 1, -1048504, 196608, 1, -1048503, 196608, 1, -1048502, 131072, 1, -1048501, 131072, 1, -1048500, 131072, 1, -1048499, 131072, 1, -1048498, 196608, 1, -1048497, 131072, 1, -1048496, 196608, 1, -1114032, 131072, 1, -1114031, 196608, 1, -1114030, 131072, 1, -1048495, 131072, 1, -1048494, 196608, 1, -1114029, 196608, 1, -1048493, 131072, 1, -1179564, 131072, 0, -1179563, 131072, 0, -1179562, 131072, 0, -1179561, 131072, 0, -1179560, 131072, 0, -1179559, 131072, 0, -1179558, 131072, 0, -1179557, 131072, 0, -1179556, 131072, 0, -1179555, 131072, 0, -1179554, 131072, 0, -1179553, 131072, 0, -1179552, 131072, 0, -1179551, 131072, 0, -1179550, 131072, 0, -1179548, 131072, 0, -1179547, 131072, 0, -1179549, 131072, 0, -1179546, 131072, 0, -1179545, 131072, 0, -982957, 131072, 1, -982956, 131072, 1, -982955, 131072, 1, -982954, 131072, 1, -982953, 131072, 1, -982952, 131072, 1, -982951, 131072, 1, -982950, 131072, 1, -982949, 131072, 1, -982948, 131072, 1, -982947, 131072, 1, -982946, 131072, 1, -982945, 131072, 1, -982944, 131072, 1, -982943, 131072, 1, -982942, 131072, 1, -1114009, 131072, 1, -983000, 131072, 1, -982999, 131072, 1, -982998, 131072, 1, -982997, 131072, 1, -982996, 131072, 1, -982995, 131072, 1, -982994, 131072, 1, -982993, 131072, 1, -982992, 131072, 1, -982991, 131072, 1, -982990, 131072, 1, -982989, 131072, 1, -982988, 131072, 1, -982987, 131072, 1, -982986, 131072, 1, -982985, 131072, 1, -982984, 131072, 1, -982983, 131072, 1, -982982, 131072, 1, -982981, 131072, 1, -982980, 131072, 1, -982979, 131072, 1, -982978, 131072, 1, -982977, 131072, 1, -982976, 131072, 1, -982975, 131072, 1, -982974, 131072, 1, -982973, 131072, 1, -982972, 131072, 1, -982971, 131072, 1, -982970, 131072, 1, -982969, 131072, 1, -982968, 131072, 1, -982967, 131072, 1, -982966, 131072, 1, -982965, 131072, 1, -982964, 131072, 1, -982963, 131072, 1, -982962, 131072, 1, -982961, 131072, 1, -982960, 131072, 1, -982959, 131072, 1, -982958, 131072, 1, -1114028, 131072, 1, -1114027, 131072, 1, -1048490, 131072, 1, -1048489, 131072, 1, -1048488, 131072, 1, -1048487, 131072, 1, -1048486, 131072, 1, -1048485, 131072, 1, -1048484, 131072, 1, -1114020, 131072, 1, -1114019, 131072, 1, -1114018, 131072, 1, -1114017, 131072, 1, -1114016, 131072, 1, -1114015, 131072, 1, -1114014, 131072, 1, -1114013, 131072, 1, -1114012, 131072, 1, -1114011, 131072, 1, -1114010, 131072, 1, -1048474, 131072, 1, -1048475, 131072, 1, -1048476, 131072, 1, -1048477, 131072, 1, -1114021, 131072, 1, -1114022, 131072, 1, -1114023, 131072, 1, -1114024, 131072, 1, -1114025, 131072, 1, -1114026, 131072, 1, -1048491, 131072, 1, -1048492, 131072, 1, -1048483, 131072, 1, -1048482, 131072, 1, -1048481, 131072, 1, -1048480, 131072, 1, -1048479, 131072, 1, -1048478, 131072, 1, -982937, 131072, 1, -982938, 131072, 1, -982939, 131072, 1, -982940, 131072, 1, -982941, 131072, 1, -1048473, 131072, 1, -1114008, 131072, 1, -1048472, 131072, 1, -982936, 131072, 1, -982935, 131072, 1, -1048471, 131072, 1, -982934, 131072, 1, -917398, 131072, 1, -917397, 131072, 1, -851861, 131072, 1, -786325, 131072, 1, -786324, 131072, 1, -720788, 131072, 1, -851860, 131072, 1, -786323, 131072, 1, -720787, 131072, 1, -720786, 131072, 1, -786322, 131072, 1, -720785, 131072, 1, -786321, 131072, 1, -786309, 131072, 1, -720773, 131072, 1, -851845, 131072, 1)
+
+[node name="slime" parent="." unique_id=391819325 instance=ExtResource("3_ah8om")]
+position = Vector2(232, -96)
+
+[node name="slime2" parent="." unique_id=1570160919 instance=ExtResource("3_ah8om")]
+position = Vector2(360, -177)
+
+[node name="purpleSlime" parent="." unique_id=1663634057 instance=ExtResource("4_p6vls")]
+position = Vector2(567, -354)
+
+[node name="purpleSlime2" parent="." unique_id=1254759001 instance=ExtResource("4_p6vls")]
+position = Vector2(1003, -364)
+
+[node name="falling-platforms" type="Node" parent="." unique_id=743506064]
+
+[node name="desert_falling-platform" parent="falling-platforms" unique_id=974881327 instance=ExtResource("5_hhfj6")]
+position = Vector2(696, -284)
+
+[node name="desert_falling-platform2" parent="falling-platforms" unique_id=64862686 instance=ExtResource("5_hhfj6")]
+position = Vector2(712, -284)
+
+[node name="desert_falling-platform3" parent="falling-platforms" unique_id=1976919883 instance=ExtResource("5_hhfj6")]
+position = Vector2(728, -284)
+
+[node name="desert_falling-platform4" parent="falling-platforms" unique_id=132219975 instance=ExtResource("5_hhfj6")]
+position = Vector2(744, -284)
+
+[node name="desert_falling-platform5" parent="falling-platforms" unique_id=1927211116 instance=ExtResource("5_hhfj6")]
+position = Vector2(760, -284)
+
+[node name="desert_falling-platform8" parent="falling-platforms" unique_id=605839070 instance=ExtResource("5_hhfj6")]
+position = Vector2(776, -284)
+
+[node name="desert_falling-platform9" parent="falling-platforms" unique_id=1630220405 instance=ExtResource("5_hhfj6")]
+position = Vector2(792, -284)
+
+[node name="desert_falling-platform10" parent="falling-platforms" unique_id=558303871 instance=ExtResource("5_hhfj6")]
+position = Vector2(808, -284)
+
+[node name="desert_falling-platform11" parent="falling-platforms" unique_id=1276091799 instance=ExtResource("5_hhfj6")]
+position = Vector2(824, -284)
+
+[node name="desert_falling-platform12" parent="falling-platforms" unique_id=1539294036 instance=ExtResource("5_hhfj6")]
+position = Vector2(840, -284)
+
+[node name="desert_falling-platform13" parent="falling-platforms" unique_id=2072861618 instance=ExtResource("5_hhfj6")]
+position = Vector2(856, -284)
+
+[node name="desert_falling-platform14" parent="falling-platforms" unique_id=1774329382 instance=ExtResource("5_hhfj6")]
+position = Vector2(872, -284)
+
+[node name="desert_falling-platform15" parent="falling-platforms" unique_id=1307462758 instance=ExtResource("5_hhfj6")]
+position = Vector2(888, -284)
+
+[node name="desert_falling-platform16" parent="falling-platforms" unique_id=593564065 instance=ExtResource("5_hhfj6")]
+position = Vector2(904, -284)
+
+[node name="desert_falling-platform17" parent="falling-platforms" unique_id=148711602 instance=ExtResource("5_hhfj6")]
+position = Vector2(920, -284)
+
+[node name="desert_falling-platform18" parent="falling-platforms" unique_id=780572927 instance=ExtResource("5_hhfj6")]
+position = Vector2(936, -284)
+
+[node name="desert_falling-platform19" parent="falling-platforms" unique_id=2060173547 instance=ExtResource("5_hhfj6")]
+position = Vector2(952, -284)
+
+[node name="desert_falling-platform20" parent="falling-platforms" unique_id=1475964776 instance=ExtResource("5_hhfj6")]
+position = Vector2(968, -284)
+
+[node name="desert_falling-platform21" parent="falling-platforms" unique_id=490787555 instance=ExtResource("5_hhfj6")]
+position = Vector2(984, -284)
+
+[node name="desert_falling-platform22" parent="falling-platforms" unique_id=907892705 instance=ExtResource("5_hhfj6")]
+position = Vector2(1000, -284)
+
+[node name="desert_falling-platform23" parent="falling-platforms" unique_id=151588692 instance=ExtResource("5_hhfj6")]
+position = Vector2(1016, -284)
+
+[node name="desert_falling-platform24" parent="falling-platforms" unique_id=2079506668 instance=ExtResource("5_hhfj6")]
+position = Vector2(1032, -284)
+
+[node name="desert_falling-platform25" parent="falling-platforms" unique_id=193572007 instance=ExtResource("5_hhfj6")]
+position = Vector2(1048, -284)
+
+[node name="desert_falling-platform26" parent="falling-platforms" unique_id=1572881383 instance=ExtResource("5_hhfj6")]
+position = Vector2(1064, -284)
+
+[node name="desert_falling-platform27" parent="falling-platforms" unique_id=1240794976 instance=ExtResource("5_hhfj6")]
+position = Vector2(1080, -284)
+
+[node name="desert_falling-platform28" parent="falling-platforms" unique_id=1718887314 instance=ExtResource("5_hhfj6")]
+position = Vector2(1096, -284)
+
+[node name="desert_falling-platform29" parent="falling-platforms" unique_id=999075042 instance=ExtResource("5_hhfj6")]
+position = Vector2(1112, -284)
+
+[node name="desert_falling-platform30" parent="falling-platforms" unique_id=1708666116 instance=ExtResource("5_hhfj6")]
+position = Vector2(1128, -284)
+
+[node name="desert_falling-platform31" parent="falling-platforms" unique_id=70726246 instance=ExtResource("5_hhfj6")]
+position = Vector2(1144, -284)
+
+[node name="desert_falling-platform32" parent="falling-platforms" unique_id=411825003 instance=ExtResource("5_hhfj6")]
+position = Vector2(1160, -284)
+
+[node name="desert_falling-platform33" parent="falling-platforms" unique_id=1956693524 instance=ExtResource("5_hhfj6")]
+position = Vector2(1176, -284)
+
+[node name="desert_falling-platform34" parent="falling-platforms" unique_id=998490385 instance=ExtResource("5_hhfj6")]
+position = Vector2(1192, -284)
+
+[node name="desert_falling-platform35" parent="falling-platforms" unique_id=1818555035 instance=ExtResource("5_hhfj6")]
+position = Vector2(1208, -284)
+
+[node name="desert_falling-platform36" parent="falling-platforms" unique_id=850658718 instance=ExtResource("5_hhfj6")]
+position = Vector2(1224, -284)
+
+[node name="desert_falling-platform37" parent="falling-platforms" unique_id=544800675 instance=ExtResource("5_hhfj6")]
+position = Vector2(1240, -284)
+
+[node name="desert_falling-platform38" parent="falling-platforms" unique_id=1663334190 instance=ExtResource("5_hhfj6")]
+position = Vector2(1256, -284)
+
+[node name="desert_falling-platform39" parent="falling-platforms" unique_id=1090492294 instance=ExtResource("5_hhfj6")]
+position = Vector2(1271, -284)
+
+[node name="spike" type="Node" parent="." unique_id=193759925]
+
+[node name="spikes" parent="spike" unique_id=509269927 instance=ExtResource("6_p6vls")]
+position = Vector2(696, -264)
+
+[node name="spikes2" parent="spike" unique_id=211616559 instance=ExtResource("6_p6vls")]
+position = Vector2(710, -264)
+
+[node name="spikes3" parent="spike" unique_id=1715592056 instance=ExtResource("6_p6vls")]
+position = Vector2(724, -264)
+
+[node name="spikes4" parent="spike" unique_id=2138101983 instance=ExtResource("6_p6vls")]
+position = Vector2(738, -264)
+
+[node name="spikes5" parent="spike" unique_id=70600937 instance=ExtResource("6_p6vls")]
+position = Vector2(752, -264)
+
+[node name="spikes6" parent="spike" unique_id=467205504 instance=ExtResource("6_p6vls")]
+position = Vector2(766, -264)
+
+[node name="spikes7" parent="spike" unique_id=1911655842 instance=ExtResource("6_p6vls")]
+position = Vector2(780, -264)
+
+[node name="spikes8" parent="spike" unique_id=1687188134 instance=ExtResource("6_p6vls")]
+position = Vector2(794, -264)
+
+[node name="spikes9" parent="spike" unique_id=425430725 instance=ExtResource("6_p6vls")]
+position = Vector2(808, -264)
+
+[node name="spikes10" parent="spike" unique_id=306665650 instance=ExtResource("6_p6vls")]
+position = Vector2(822, -264)
+
+[node name="spikes11" parent="spike" unique_id=1388770875 instance=ExtResource("6_p6vls")]
+position = Vector2(836, -264)
+
+[node name="spikes12" parent="spike" unique_id=1272856772 instance=ExtResource("6_p6vls")]
+position = Vector2(850, -264)
+
+[node name="spikes13" parent="spike" unique_id=702826452 instance=ExtResource("6_p6vls")]
+position = Vector2(864, -264)
+
+[node name="spikes14" parent="spike" unique_id=1707565398 instance=ExtResource("6_p6vls")]
+position = Vector2(878, -264)
+
+[node name="spikes15" parent="spike" unique_id=1407108608 instance=ExtResource("6_p6vls")]
+position = Vector2(892, -264)
+
+[node name="spikes16" parent="spike" unique_id=1335566988 instance=ExtResource("6_p6vls")]
+position = Vector2(906, -264)
+
+[node name="spikes17" parent="spike" unique_id=702132681 instance=ExtResource("6_p6vls")]
+position = Vector2(920, -264)
+
+[node name="spikes18" parent="spike" unique_id=814861322 instance=ExtResource("6_p6vls")]
+position = Vector2(934, -264)
+
+[node name="spikes19" parent="spike" unique_id=1825351209 instance=ExtResource("6_p6vls")]
+position = Vector2(948, -264)
+
+[node name="spikes20" parent="spike" unique_id=1178111051 instance=ExtResource("6_p6vls")]
+position = Vector2(962, -264)
+
+[node name="spikes21" parent="spike" unique_id=2035459435 instance=ExtResource("6_p6vls")]
+position = Vector2(976, -264)
+
+[node name="spikes22" parent="spike" unique_id=1173731761 instance=ExtResource("6_p6vls")]
+position = Vector2(990, -264)
+
+[node name="spikes23" parent="spike" unique_id=1380173860 instance=ExtResource("6_p6vls")]
+position = Vector2(1004, -264)
+
+[node name="spikes24" parent="spike" unique_id=1454099334 instance=ExtResource("6_p6vls")]
+position = Vector2(1018, -264)
+
+[node name="spikes25" parent="spike" unique_id=1406265802 instance=ExtResource("6_p6vls")]
+position = Vector2(1032, -264)
+
+[node name="spikes26" parent="spike" unique_id=167398727 instance=ExtResource("6_p6vls")]
+position = Vector2(1046, -264)
+
+[node name="spikes27" parent="spike" unique_id=965103603 instance=ExtResource("6_p6vls")]
+position = Vector2(1060, -264)
+
+[node name="spikes28" parent="spike" unique_id=1801339481 instance=ExtResource("6_p6vls")]
+position = Vector2(1074, -264)
+
+[node name="spikes29" parent="spike" unique_id=1534794227 instance=ExtResource("6_p6vls")]
+position = Vector2(1088, -264)
+
+[node name="spikes30" parent="spike" unique_id=1643462597 instance=ExtResource("6_p6vls")]
+position = Vector2(1102, -264)
+
+[node name="spikes31" parent="spike" unique_id=1375795332 instance=ExtResource("6_p6vls")]
+position = Vector2(1116, -264)
+
+[node name="spikes32" parent="spike" unique_id=180157661 instance=ExtResource("6_p6vls")]
+position = Vector2(1130, -264)
+
+[node name="spikes33" parent="spike" unique_id=1705280576 instance=ExtResource("6_p6vls")]
+position = Vector2(1144, -264)
+
+[node name="spikes34" parent="spike" unique_id=1518318100 instance=ExtResource("6_p6vls")]
+position = Vector2(1158, -264)
+
+[node name="spikes35" parent="spike" unique_id=593531245 instance=ExtResource("6_p6vls")]
+position = Vector2(1172, -264)
+
+[node name="spikes36" parent="spike" unique_id=1936007617 instance=ExtResource("6_p6vls")]
+position = Vector2(1186, -264)
+
+[node name="spikes37" parent="spike" unique_id=20515985 instance=ExtResource("6_p6vls")]
+position = Vector2(1200, -264)
+
+[node name="spikes38" parent="spike" unique_id=79842811 instance=ExtResource("6_p6vls")]
+position = Vector2(1214, -264)
+
+[node name="spikes39" parent="spike" unique_id=1527918855 instance=ExtResource("6_p6vls")]
+position = Vector2(1228, -264)
+
+[node name="spikes40" parent="spike" unique_id=20436378 instance=ExtResource("6_p6vls")]
+position = Vector2(1242, -264)
+
+[node name="spikes41" parent="spike" unique_id=2135871779 instance=ExtResource("6_p6vls")]
+position = Vector2(1256, -264)
+
+[node name="spikes42" parent="spike" unique_id=1078414594 instance=ExtResource("6_p6vls")]
+position = Vector2(1270, -264)
+
+[node name="asteroid-timer" type="Timer" parent="." unique_id=260804265]
+autostart = true
+
+[node name="hidden-spike" parent="." unique_id=1284218939 instance=ExtResource("8_wae8j")]
+position = Vector2(1458, -277)
+
+[node name="desert-platform" parent="." unique_id=629132220 instance=ExtResource("9_ha73p")]
+position = Vector2(1808, -186)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="desert-platform" unique_id=863148317]
+libraries/ = SubResource("AnimationLibrary_ax3dk")
+autoplay = &"move"
+
+[node name="PixelDesertLandscape8BitGameLevelBackground" type="Sprite2D" parent="." unique_id=750478251]
+z_index = -10
+position = Vector2(1432.5, -134.5)
+scale = Vector2(1.8653063, 1.0825148)
+texture = ExtResource("11_56dhn")
+
+[connection signal="timeout" from="asteroid-timer" to="." method="_on_asteroidtimer_timeout"]
