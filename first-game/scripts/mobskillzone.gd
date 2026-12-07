@@ -1,11 +1,15 @@
 extends Area2D
 
+const Coin = preload("res://scenes/coin.tscn")
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 
 func _on_area_entered(area: Area2D) -> void:
 	var mob = area.get_parent()
 	if mob.is_in_group("Mobs"):
-		print("slime died")
+		var coin =  Coin.instantiate()
+		coin.global_position =  mob.global_position
+		get_tree().current_scene.call_deferred("add_child", coin)
 
 		
 		area.set_deferred("monitoring", false)

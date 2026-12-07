@@ -2,7 +2,7 @@ extends Area2D
 
 
 @onready var animation_player: AnimationPlayer = $pickupsound/AnimationPlayer
-@onready var game_manager: Node = %"game-manager"
+@onready var game_manager = get_tree().current_scene.get_node("game-manager")
 
 
 func _on_body_entered(_body: Node2D) -> void:

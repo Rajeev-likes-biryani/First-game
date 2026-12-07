@@ -5,9 +5,10 @@ extends Line2D
 
 var gravity : float  = ProjectSettings.get_setting("physics/2d/default_gravity")
 
-@onready var bow: CharacterBody2D = $"../.."
+@onready var bow: AnimatedSprite2D = $".."
 
 func _ready() -> void:
+	top_level = true
 	points.clear()
 	visible = false
 	bow.aim_changed.connect( _on_aim_changed ) 
