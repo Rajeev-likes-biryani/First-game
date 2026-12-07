@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dwfkuh6kupglp"]
+
+[ext_resource type="Script" uid="uid://c4d34ugv5jae" path="res://scripts/bowpickup.gd" id="1_g0kls"]
+[ext_resource type="Resource" uid="uid://cskf37m58hr8f" path="res://inventory/items/bow.tres" id="2_j33u3"]
+[ext_resource type="Texture2D" uid="uid://bhq30rwlvwyqa" path="res://assets/sprites/Bow and Arrows.png" id="2_vs8ke"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13qdw"]
+size = Vector2(10, 16)
+
+[node name="Bowpickup" type="Area2D" unique_id=449469792]
+collision_mask = 2
+script = ExtResource("1_g0kls")
+item = ExtResource("2_j33u3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1993478984]
+texture = ExtResource("2_vs8ke")
+region_enabled = true
+region_rect = Rect2(4.6601686, 0, 9.598798, 16.07634)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=102679584]
+shape = SubResource("RectangleShape2D_13qdw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

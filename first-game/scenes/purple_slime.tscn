@@ -76,7 +76,6 @@ fireball_scene = ExtResource("2_o0hry")
 position = Vector2(-2, 6)
 sprite_frames = SubResource("SpriteFrames_xrivr")
 autoplay = "default"
-frame_progress = 0.93788815
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1768201927 groups=["Mobs"]]
 position = Vector2(-2, 11)

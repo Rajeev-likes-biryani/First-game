@@ -11,6 +11,7 @@
 [ext_resource type="FontFile" uid="uid://deboi28ohk5mi" path="res://assets/fonts/PixelOperator8.ttf" id="8_gee14"]
 [ext_resource type="FontFile" uid="uid://c2a0ljdicyp7d" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://c3o3pmkqghydk" path="res://scenes/portal.tscn" id="11_kvpfn"]
+[ext_resource type="PackedScene" uid="uid://dwfkuh6kupglp" path="res://scenes/bowpickup.tscn" id="12_dinhu"]
 
 [sub_resource type="Animation" id="Animation_kvpfn"]
 length = 0.001
@@ -511,5 +512,8 @@ position = Vector2(976, 173)
 
 [node name="portal" parent="portal" unique_id=1731482155 instance=ExtResource("11_kvpfn")]
 position = Vector2(955, 173)
+
+[node name="Bowpickup" parent="." unique_id=449469792 instance=ExtResource("12_dinhu")]
+position = Vector2(935, -172)
 
 [editable path="portal"]
