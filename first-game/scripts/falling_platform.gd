@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 func _on_trigger_area_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		print("player landed")
-		trigger_area.monitoring = false
+		trigger_area.set_deferred("monitoring", false)
 		fall_timer.start()
 
 
