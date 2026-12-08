@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://derv74l7yuts"]
+
+[ext_resource type="Script" uid="uid://dx8e100i5gp7x" path="res://scripts/shieldpickup.gd" id="1_jtup4"]
+[ext_resource type="Texture2D" uid="uid://bx5umpcbmb718" path="res://assets/sprites/Shield_1_160x160.png" id="2_dpcwm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 22.0
+
+[node name="shieldpickup" type="Area2D" unique_id=916190768]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_jtup4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1631318007]
+position = Vector2(0, 0.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_dpcwm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1638720999]
+shape = SubResource("CircleShape2D_xrivr")

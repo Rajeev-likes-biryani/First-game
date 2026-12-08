@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bu1xce27sl27d"]
+
+[ext_resource type="Script" uid="uid://clfokokedynui" path="res://scripts/fireball.gd" id="1_cb14k"]
+[ext_resource type="Texture2D" uid="uid://dpeo5ccicylbt" path="res://assets/sprites/Sheets/Creation-Sheet.png" id="2_7kba2"]
+[ext_resource type="PackedScene" uid="uid://blvwdlr0punbb" path="res://scenes/killzone.tscn" id="3_43lgj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vqoxj"]
+atlas = ExtResource("2_7kba2")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86oub"]
+atlas = ExtResource("2_7kba2")
+region = Rect2(704, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaphm"]
+atlas = ExtResource("2_7kba2")
+region = Rect2(768, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mi4h5"]
+atlas = ExtResource("2_7kba2")
+region = Rect2(832, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vqoxj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86oub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaphm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mi4h5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 4.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_13qdw"]
+radius = 4.0
+
+[node name="fireball" type="Area2D" unique_id=1878684623 groups=["projectiles"]]
+z_index = 30
+collision_mask = 3
+script = ExtResource("1_cb14k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=492715880 groups=["projectiles"]]
+sprite_frames = SubResource("SpriteFrames_xrivr")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2049517700 groups=["projectiles"]]
+shape = SubResource("CircleShape2D_xrivr")
+
+[node name="Killzone" parent="." unique_id=1720527421 instance=ExtResource("3_43lgj")]
+z_index = 30
+position = Vector2(-20, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=80746503]
+position = Vector2(20, -10)
+shape = SubResource("CircleShape2D_13qdw")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
