@@ -12,8 +12,11 @@ func update(slot :invSlot):
 		 
 		item_visual.visible =true
 		item_visual.texture = slot.item.texture
+		var tex_size = slot.item.texture.get_size()
+		var fit = 16.0 / max(tex_size.x, tex_size.y)
+		item_visual.scale = Vector2(fit, fit)
 		if slot.amount > 1 :
 			amount_text.visible = true
-		amount_text.text = str(slot.amount)
+			amount_text.text = str(slot.amount)
 		
 		
