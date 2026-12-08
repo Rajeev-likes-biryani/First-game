@@ -14,7 +14,7 @@ of the sword is still unknown( I might also need to learn how to make a dash att
 ![Inventory hotbar with the bow and shield, next to the level portal](first-game/screenshots/inventory-portal.png)
 - **Hazards.** Falling platforms, hidden spike traps that spring when you step near them, and asteroids that break the bridges they hit.
 | ![Shielding against a falling asteroid](first-game/screenshots/asteroid.png) | ![Hidden spike traps](first-game/screenshots/hidden-spikes.png) |
-| :---: | :---: |
+
 
 
 ## Controls
