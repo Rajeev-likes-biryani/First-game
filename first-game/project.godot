@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="first game"
-run/main_scene="uid://dddrkc61tya53"
+run/main_scene="uid://7215mgyjyeky"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [audio]
