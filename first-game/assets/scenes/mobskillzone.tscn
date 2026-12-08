@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://tjvpixg3rndi"]
+
+[ext_resource type="Script" uid="uid://c8rlewp6y2bgw" path="res://scripts/mobskillzone.gd" id="1_bswm4"]
+
+[node name="Mobskillzone" type="Area2D" unique_id=2116894446]
+script = ExtResource("1_bswm4")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

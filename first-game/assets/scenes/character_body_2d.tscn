@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://2n7o7b74f55q"]
+
+[ext_resource type="Texture2D" uid="uid://cyf5wugai1ou7" path="res://assets/sprites/knight-2.png" id="1_lj8jo"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1191793002]
+
+[node name="Knight2" type="Sprite2D" parent="." unique_id=1373602374]
+position = Vector2(23, -19)
+texture = ExtResource("1_lj8jo")
+region_enabled = true
+region_rect = Rect2(13.855087, 43.60737, 51.417007, 65.587265)

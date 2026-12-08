@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bw8m46ek3lm0h"]
+
+[ext_resource type="Texture2D" uid="uid://c3iib15qkseap" path="res://assets/sprites/platforms.png" id="1_8ckbs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(32, 9)
+
+[node name="desert-platform" type="AnimatableBody2D" unique_id=1406055160]
+z_index = 30
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=364848319]
+texture = ExtResource("1_8ckbs")
+region_enabled = true
+region_rect = Rect2(16.108643, 16.263292, 32.011765, 9.112839)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1554881665]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_xrivr")

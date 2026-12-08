@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://ejuq8iwrjygn"]
+
+[ext_resource type="Script" uid="uid://bhfig78ad8guy" path="res://scripts/hidden_spike.gd" id="1_i4sa2"]
+[ext_resource type="Texture2D" uid="uid://bklfpha2cdvii" path="res://assets/sprites/Moving Spikes 32x32 scaled 64x64.png" id="1_ok4jl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4sa2"]
+atlas = ExtResource("1_ok4jl")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7laxs"]
+atlas = ExtResource("1_ok4jl")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lkxbi"]
+atlas = ExtResource("1_ok4jl")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ps0tf"]
+atlas = ExtResource("1_ok4jl")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4sa2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7laxs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lkxbi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ps0tf")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+size = Vector2(33, 12)
+
+[node name="hidden-spike" type="Area2D" unique_id=1284218939]
+script = ExtResource("1_i4sa2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1713820394]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_xrivr")
+animation = &"attack"
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1922159189]
+position = Vector2(0.5, -11)
+shape = SubResource("RectangleShape2D_xrivr")
+metadata/_edit_group_ = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
