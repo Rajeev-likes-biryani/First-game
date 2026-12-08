@@ -35,9 +35,13 @@ I didnt change much but he uses cannon and cannon balls I use bow and arrow and 
 - seyff tutorial on falling platforms (https://youtu.be/2VCwLSMMlIw?si=47HV86HVthBg20Jy)
  I made it so that the platforms in level 3 can only fall one they get hit with an asteroid.
 
+ -Devworm tutorial for inventory (https://youtu.be/X3J0fSodKgs?si=2Xrb7y3Yt3wZ2P2z)
+ I made only 3 slots and u can actually equip stuff from my inv.
+
 - Godot docs for purple slime to shoot fireballs
 
 - catyaki tutorial for asteroids
+
  
 ## Ai usage
  Ai was used in this project but in a limit.
