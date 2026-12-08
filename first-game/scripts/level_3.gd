@@ -4,7 +4,7 @@ var asteroid_secne = preload("res://scenes/asteroid.tscn")
 @onready var player: CharacterBody2D = $player
 
 
-var MIN_X = 687
+var MIN_X = 650
 var MAX_X = 1292
 
 

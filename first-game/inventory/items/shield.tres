@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="invItem" format=3 uid="uid://cgxiyutadnyuw"]
+
+[ext_resource type="Script" uid="uid://bp07p6jnr8g04" path="res://inventory/Inventor_item.gd" id="1_yiq7y"]
+[ext_resource type="Texture2D" uid="uid://bx5umpcbmb718" path="res://assets/sprites/Shield_1_160x160.png" id="2_uifvl"]
+
+[resource]
+script = ExtResource("1_yiq7y")
+name = "Shield"
+texture = ExtResource("2_uifvl")
+metadata/_custom_type_script = "uid://bp07p6jnr8g04"

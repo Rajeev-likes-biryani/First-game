@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" uid="uid://dcyxcftwovq4j" path="res://scenes/slime.tscn" id="10_hey2k"]
 [ext_resource type="PackedScene" uid="uid://ckpd1j16yqfcu" path="res://scenes/purple_slime.tscn" id="10_que50"]
 [ext_resource type="PackedScene" uid="uid://c3o3pmkqghydk" path="res://scenes/portal.tscn" id="11_hey2k"]
-[ext_resource type="PackedScene" uid="uid://dwfkuh6kupglp" path="res://scenes/bowpickup.tscn" id="12_172wr"]
 [ext_resource type="PackedScene" uid="uid://derv74l7yuts" path="res://scenes/shieldpickup.tscn" id="13_g2hoc"]
 [ext_resource type="Resource" uid="uid://cgxiyutadnyuw" path="res://inventory/items/shield.tres" id="14_fldb1"]
 
@@ -303,9 +302,6 @@ position = Vector2(536, -17)
 position = Vector2(-24, -18)
 script = null
 
-[node name="Bowpickup2" parent="." unique_id=392837251 instance=ExtResource("12_172wr")]
-position = Vector2(392, -9)
-
 [node name="portal2" parent="." unique_id=548268607 instance=ExtResource("11_hey2k")]
 position = Vector2(1120, -82)
 next_level = "uid://dddrkc61tya53"
@@ -317,5 +313,42 @@ item = ExtResource("14_fldb1")
 
 [node name="slime2" parent="." unique_id=1993421754 instance=ExtResource("10_hey2k")]
 position = Vector2(1006, 32)
+
+[node name="labels" type="Node" parent="." unique_id=2051119997]
+
+[node name="Label" type="Label" parent="labels" unique_id=435127094]
+offset_left = -4.0
+offset_top = -82.0
+offset_right = 181.0
+offset_bottom = -8.0
+theme_override_fonts/font = ExtResource("2_wo48x")
+theme_override_font_sizes/font_size = 8
+text = "So you decided to come 
+press X to open your 
+inventory and 1 to 3 to 
+navigate through the 
+slots and right click to 
+use the bow
+"
+
+[node name="Label2" type="Label" parent="labels" unique_id=1305088527]
+offset_left = 146.0
+offset_top = -34.0
+offset_right = 293.0
+offset_bottom = -15.0
+theme_override_fonts/font = ExtResource("2_wo48x")
+theme_override_font_sizes/font_size = 8
+text = "Totally normal bridge
+ignore the warning sign"
+
+[node name="Label3" type="Label" parent="labels" unique_id=734355683]
+offset_left = 428.0
+offset_top = -113.0
+offset_right = 519.0
+offset_bottom = -94.0
+theme_override_fonts/font = ExtResource("2_wo48x")
+theme_override_font_sizes/font_size = 8
+text = "kill the slime 
+for more coins"
 
 [connection signal="body_entered" from="shieldpickup" to="shieldpickup" method="_on_body_entered"]

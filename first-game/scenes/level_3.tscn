@@ -238,8 +238,8 @@ theme_override_fonts/font = ExtResource("3_p3r0x")
 theme_override_font_sizes/font_size = 8
 
 [node name="Download(17)" type="Sprite2D" parent="." unique_id=1745957822]
-position = Vector2(312.875, -147.12502)
-scale = Vector2(1.3440973, 1.3191358)
+position = Vector2(280.875, -147.12502)
+scale = Vector2(1.4329861, 1.3191358)
 texture = ExtResource("10_vcx5n")
 
 [node name="player" parent="." unique_id=1130965860 instance=ExtResource("1_h23n6")]
@@ -505,6 +505,7 @@ position = Vector2(1459, -284)
 position = Vector2(2008, -220)
 
 [node name="asteroid-timer" type="Timer" parent="." unique_id=260804265]
+wait_time = 0.5
 autostart = true
 
 [node name="desert-platform" parent="." unique_id=629132220 instance=ExtResource("9_ha73p")]
@@ -516,8 +517,8 @@ autoplay = &"move"
 
 [node name="PixelDesertLandscape8BitGameLevelBackground" type="Sprite2D" parent="." unique_id=750478251]
 z_index = -10
-position = Vector2(1534, -141)
-scale = Vector2(2.0074828, 1.0736738)
+position = Vector2(1535, -146.875)
+scale = Vector2(2.0074828, 1.0535363)
 texture = ExtResource("11_56dhn")
 
 [node name="slimes" type="Node" parent="." unique_id=748337133]
@@ -530,9 +531,6 @@ position = Vector2(360, -177)
 
 [node name="purpleSlime" parent="slimes" unique_id=1663634057 instance=ExtResource("4_p6vls")]
 position = Vector2(567, -354)
-
-[node name="purpleSlime2" parent="slimes" unique_id=1254759001 instance=ExtResource("4_p6vls")]
-position = Vector2(1003, -364)
 
 [node name="Killzone" parent="." unique_id=1720527421 instance=ExtResource("14_p3r0x")]
 position = Vector2(89, 40)
@@ -568,5 +566,78 @@ position = Vector2(1806, -198)
 
 [node name="coin9" parent="coins" unique_id=1600220107 instance=ExtResource("15_5xqnf")]
 position = Vector2(1655, -294)
+
+[node name="coin" parent="." unique_id=8600844 instance=ExtResource("15_5xqnf")]
+position = Vector2(2104, -304)
+
+[node name="coin2" parent="." unique_id=156628645 instance=ExtResource("15_5xqnf")]
+position = Vector2(1576, -339)
+
+[node name="Node" type="Node" parent="." unique_id=234652555]
+
+[node name="Label" type="Label" parent="Node" unique_id=1022963596]
+offset_left = -8.0
+offset_top = -104.0
+offset_right = 196.0
+offset_bottom = -41.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "Congrats on making this 
+far brave solider. You can 
+use your shield to deflect
+things like fireballs. The 
+shield was made by gods 
+so it can even deflect asteroids."
+
+[node name="Label2" type="Label" parent="Node" unique_id=1527756249]
+offset_left = 143.0
+offset_top = -162.0
+offset_right = 312.0
+offset_bottom = -148.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "Use the arrows to climb up "
+
+[node name="Label3" type="Label" parent="Node" unique_id=117849060]
+offset_left = 594.0
+offset_top = -356.0
+offset_right = 746.0
+offset_bottom = -315.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "We heard your complains
+from level 2and now the
+bridge doesnt fall if you
+ walk on it"
+
+[node name="Label4" type="Label" parent="Node" unique_id=1859810339]
+offset_left = 942.0
+offset_top = -344.0
+offset_right = 1251.0
+offset_bottom = -336.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "Nobody said anyhting about asteroid protection..."
+
+[node name="Label5" type="Label" parent="Node" unique_id=449864712]
+offset_left = 1287.0
+offset_top = -356.0
+offset_right = 1453.0
+offset_bottom = -315.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "During the last great war
+traps were placed in these
+areas I took down many 
+but some still remain"
+
+[node name="Label" type="Label" parent="." unique_id=1614605512]
+offset_left = 1873.0
+offset_top = -289.0
+offset_right = 2152.0
+offset_bottom = -266.0
+theme_override_fonts/font = ExtResource("3_p3r0x")
+theme_override_font_sizes/font_size = 8
+text = "THE END!! New levels coming soon..."
 
 [connection signal="timeout" from="asteroid-timer" to="." method="_on_asteroidtimer_timeout"]

@@ -446,16 +446,19 @@ shape = SubResource("WorldBoundaryShape2D_xrivr")
 [node name="labels" type="Node" parent="." unique_id=1129591259]
 
 [node name="Label" type="Label" parent="labels" unique_id=1020036330]
-offset_left = -98.0
-offset_top = -58.0
+offset_left = -144.0
+offset_top = -90.0
 offset_right = 27.0
-offset_bottom = -17.0
+offset_bottom = -16.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8_gee14")
 theme_override_font_sizes/font_size = 8
 text = "Press space to jump
 D or --> for right
 A or <-- for left
+Tip: collect all of the coins
+to get something cool
+
 "
 
 [node name="Label2" type="Label" parent="labels" unique_id=1593450973]
@@ -500,6 +503,18 @@ theme_override_font_sizes/font_size = 8
 text = "Didn't Imagine
  you would 
 actually make it"
+
+[node name="Label6" type="Label" parent="labels" unique_id=1397897103]
+offset_left = 931.0
+offset_top = -220.0
+offset_right = 1329.0
+offset_bottom = -190.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("8_gee14")
+theme_override_font_sizes/font_size = 8
+text = "Go onwards at your own
+risk, I have given you a 
+bow to help you."
 
 [node name="portal" parent="." unique_id=1459238133 instance=ExtResource("11_kvpfn")]
 position = Vector2(899, -178)
