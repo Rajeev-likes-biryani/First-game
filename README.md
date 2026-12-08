@@ -24,7 +24,7 @@ of the sword is still unknown( I might also need to learn how to make a dash att
 | Move | `A` / `D` or `←` / `→` |
 | Jump | `Space` |
 | Aim | Mouse |
-| Charge and shoot (bow) | Hold and release `Left Click` or `V` |
+| Charge and shoot (bow) | Hold and release `Left Click` |
 | Open inventory | `X` |
 | Select hotbar slot | `1` `2` `3` (press again to put the item away) |
 
