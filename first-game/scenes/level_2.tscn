@@ -12,6 +12,8 @@
 [ext_resource type="PackedScene" uid="uid://ckpd1j16yqfcu" path="res://scenes/purple_slime.tscn" id="10_que50"]
 [ext_resource type="PackedScene" uid="uid://c3o3pmkqghydk" path="res://scenes/portal.tscn" id="11_hey2k"]
 [ext_resource type="PackedScene" uid="uid://dwfkuh6kupglp" path="res://scenes/bowpickup.tscn" id="12_172wr"]
+[ext_resource type="PackedScene" uid="uid://derv74l7yuts" path="res://scenes/shieldpickup.tscn" id="13_g2hoc"]
+[ext_resource type="Resource" uid="uid://cgxiyutadnyuw" path="res://inventory/items/shield.tres" id="14_fldb1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1y8me"]
 texture = ExtResource("1_jm1iu")
@@ -238,9 +240,6 @@ position = Vector2(244, 5)
 [node name="coin3" parent="coins" unique_id=668625543 instance=ExtResource("5_b4j7a")]
 position = Vector2(310, -20)
 
-[node name="coin4" parent="coins" unique_id=538779391 instance=ExtResource("5_b4j7a")]
-position = Vector2(611, -101)
-
 [node name="coin5" parent="coins" unique_id=25474421 instance=ExtResource("5_b4j7a")]
 position = Vector2(413, -150)
 
@@ -252,6 +251,15 @@ position = Vector2(446, -56)
 
 [node name="coin8" parent="coins" unique_id=149615581 instance=ExtResource("5_b4j7a")]
 position = Vector2(543, -103)
+
+[node name="coin9" parent="coins" unique_id=579707153 instance=ExtResource("5_b4j7a")]
+position = Vector2(961, -52)
+
+[node name="coin10" parent="coins" unique_id=1863765900 instance=ExtResource("5_b4j7a")]
+position = Vector2(726, -55)
+
+[node name="coin12" parent="coins" unique_id=1560517024 instance=ExtResource("5_b4j7a")]
+position = Vector2(929, 27)
 
 [node name="falling-platforms" type="Node" parent="." unique_id=1121095348]
 
@@ -301,3 +309,13 @@ position = Vector2(392, -9)
 [node name="portal2" parent="." unique_id=548268607 instance=ExtResource("11_hey2k")]
 position = Vector2(1120, -82)
 next_level = "uid://dddrkc61tya53"
+
+[node name="shieldpickup" parent="." unique_id=916190768 instance=ExtResource("13_g2hoc")]
+position = Vector2(1082, -79)
+collision_mask = 3
+item = ExtResource("14_fldb1")
+
+[node name="slime2" parent="." unique_id=1993421754 instance=ExtResource("10_hey2k")]
+position = Vector2(1006, 32)
+
+[connection signal="body_entered" from="shieldpickup" to="shieldpickup" method="_on_body_entered"]

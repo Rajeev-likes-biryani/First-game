@@ -26,7 +26,7 @@ shape = SubResource("RectangleShape2D_xrivr")
 
 [node name="trigger_area" type="Area2D" parent="." unique_id=1424575444]
 z_index = 30
-collision_mask = 2
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="trigger_area" unique_id=1366832499]
 position = Vector2(0, -3)

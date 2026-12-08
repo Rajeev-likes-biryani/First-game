@@ -329,20 +329,19 @@ collision_layer = 3
 script = ExtResource("7_ur7pv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="weapons/Shield" unique_id=2058168305]
-position = Vector2(20, -5)
+position = Vector2(14, -4)
 shape = SubResource("CapsuleShape2D_b1lj4")
 metadata/_edit_group_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="weapons/Shield" unique_id=1927912242]
 z_index = 30
-position = Vector2(20, -4)
+position = Vector2(14, -4)
 rotation = 0.015531777
 scale = Vector2(0.042499997, 0.12254106)
 texture = ExtResource("8_y4r1p")
 metadata/_edit_group_ = true
 
 [node name="InvUI" parent="." unique_id=1041823781 instance=ExtResource("7_fjrip")]
-visible = false
 offset_left = -58.0
 offset_top = -61.0
 offset_right = 58.0
